@@ -1,0 +1,23 @@
+.BG{
+    width:1474px;
+    height:690px;
+}
+
+.bg-content{
+    padding-top: 20%;
+    text-align: center;
+    color: black;
+}
+
+.BG a{
+    color: white;
+    text-decoration: none;
+}
+
+.bg-content h1{
+    color:whitesmoke;
+}
+
+.bg-content p{
+    color:whitesmoke;
+}
